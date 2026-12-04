@@ -6,8 +6,7 @@ namespace Demo
     public class Chain : MonoBehaviour
     {
         public Transform m_spawnPoint;
-
-        public GameObject[] m_chain = new GameObject[15];
+        public GameObject[] m_chain = new GameObject[50];
 
         public Transform m_surfaceSpawn;
 
@@ -27,6 +26,7 @@ namespace Demo
                 {
                     m_chain[i].GetComponent<HingeJoint>().connectedBody = m_chain[i - 1].GetComponent<Rigidbody>();
                     //m_chain[i].AddComponent<HingeJoint>().connectedBody = m_chain[i - 1].GetComponent<Rigidbody>();
+
                 }
 
 
