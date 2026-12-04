@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8311938996509023419
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: m_TriplanarOrientedRemake
+  m_Shader: {fileID: -6465566751694194690, guid: dc120aaa3459cd247a095969b1755da1, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _TextureMap01:
+        m_Texture: {fileID: 2800000, guid: 354a60728ea36b148b6df08dc2429a2f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureMap02:
+        m_Texture: {fileID: 2800000, guid: 354a60728ea36b148b6df08dc2429a2f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BlendingMap01: 11.23
+    - _BlendingMap02: 0.99
+    - _NoiseScale: 6.98
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _SlimyIntensity: 0
+    - _SmoothnessIntensity: 0.65
+    - _SmoothstepMap01: 0
+    - _TilingMap01: 1.26
+    - _TilingMap02: 1.13
+    m_Colors:
+    - _BlendingDirection: {r: 0, g: 1, b: 0, a: 0}
+    - _BlendingSmoothness: {r: 0, g: 1, b: 0, a: 0}
+    - _Color01Map02: {r: 0.1437313, g: 0.5754717, b: 0.008143453, a: 1}
+    - _Color02Map02: {r: 0, g: 1, b: 0.12648225, a: 1}
+    - _Map01Color01: {r: 0.35849056, g: 0.25421265, b: 0.045656793, a: 1}
+    - _Map01Color02: {r: 0.41509432, g: 0.32036716, b: 0.12726949, a: 1}
+    - _Map02Color01: {r: 0.9811321, g: 0.25818098, b: 0.0416518, a: 1}
+    - _Map02Color02: {r: 0, g: 0.09286618, b: 1, a: 1}
+    - _NoiseSmoothstep: {r: 1.24, g: 1.4, b: 0, a: 0}
+    - _SmoothstepMap01: {r: 0.3, g: 0.95, b: 0, a: 0}
+    - _SmoothstepMap02: {r: 0.02, g: 1.18, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

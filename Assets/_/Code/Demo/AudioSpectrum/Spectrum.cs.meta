@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: b4d54afac766ee14aba795dbafdc70e7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_audioSource: {instanceID: 0}
+  - m_barModel: {fileID: 2480494016400513760, guid: 339d5cc3dc553414fb8429da1f3aae37, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
